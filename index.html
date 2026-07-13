@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>THE NEON ROYALTY | AYESHA & AHMED</title>
+    
+    <!-- Premium Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Montserrat:wght@100;300;400;600;900&family=Great+Vibes&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cinematic Preloader -->
+    <div id="master-loader">
+        <div class="loader-content">
+            <div class="neon-circle">
+                <span class="loader-initials">A & A</span>
+            </div>
+            <div class="loader-bar"><div class="fill"></div></div>
+            <p class="loader-status neon-gold">ALIGING THE STARS...</p>
+        </div>
+    </div>
+
+    <!-- Music Engine (Auto-starts on Unlock) -->
+    <div class="neon-music-player" id="music-trigger" onclick="toggleAudio()">
+        <div class="music-visual">
+            <span class="v-bar"></span><span class="v-bar"></span><span class="v-bar"></span><span class="v-bar"></span>
+        </div>
+        <p class="music-text neon-blue-text">ROYAL BEATS</p>
+        <audio id="main-track" loop>
+            <!-- High Quality Wedding Instrumental -->
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Floating Neural Particles Canvas -->
+    <canvas id="neon-canvas"></canvas>
+
+    <!-- LANDING: THE 3D NEON VAULT -->
+    <div id="invitation-overlay">
+        <div class="perspective-box">
+            <div class="invitation-card-3d" id="tilt-card">
+                <div class="card-inner-glow"></div>
+                <div class="card-face">
+                    <div class="corner-ornament top-left"></div>
+                    <div class="corner-ornament bottom-right"></div>
+                    
+                    <div class="card-body">
+                        <p class="neon-text-blue small-caps">The Wedding Invitation</p>
+                        <h1 class="couple-title">
+                            <span class="name neon-gold-text">Ayesha</span>
+                            <span class="and-symbol neon-pink-text">&</span>
+                            <span class="name neon-gold-text">Ahmed</span>
+                        </h1>
+                        <div class="date-glow-box">
+                            <p class="neon-text-gold">12 . 07 . 2026</p>
+                        </div>
+                        <p class="neon-text-pink subtitle">A SAGA OF ELECTRIC LOVE</p>
+                        
+                        <button class="ignite-btn" onclick="igniteExperience()">
+                            <span class="btn-glow-layer"></span>
+                            <span class="btn-content">OPEN THE ROYAL VAULT</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN INTERACTIVE CONTENT -->
+    <main id="web-content" class="locked">
+        
+        <!-- Navbar -->
+        <nav class="neon-nav">
+            <div class="logo neon-gold-text">A&A</div>
+            <div class="nav-links">
+                <a href="#story" class="neon-blue-text">STORY</a>
+                <a href="#events" class="neon-pink-text">EVENTS</a>
+                <a href="#rsvp" class="neon-gold-text">RSVP</a>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-bg-parallax"></div>
+            <div class="hero-content">
+                <h2 class="neon-text-pink typing-text" id="typewriter"></h2>
+                <div class="mega-countdown">
+                    <div class="c-unit neon-border-gold"> <span id="days">00</span> <p>DAYS</p> </div>
+                    <div class="c-unit neon-border-blue"> <span id="hours">00</span> <p>HRS</p> </div>
+                    <div class="c-unit neon-border-pink"> <span id="mins">00</span> <p>MIN</p> </div>
+                    <div class="c-unit neon-border-gold"> <span id="secs">00</span> <p>SEC</p> </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Couple Section -->
+        <section class="couple-section" id="story">
+            <h2 class="title-3d neon-gold-text">THE ROYAL COUPLE</h2>
+            <div class="couple-grid">
+                <div class="profile-box groom-box reveal-left">
+                    <div class="neon-hex">
+                        <img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?q=80&w=600" alt="Groom">
+                    </div>
+                    <h3 class="neon-text-blue">AHMED SHEIKH</h3>
+                    <p class="neon-description">The King of her heart, a soul of gold.</p>
+                </div>
+                <div class="profile-box bride-box reveal-right">
+                    <div class="neon-hex pink-border">
+                        <img src="https://images.unsplash.com/photo-1594463750939-ebb28c3f5f53?q=80&w=600" alt="Bride">
+                    </div>
+                    <h3 class="neon-text-pink">AYESHA KHAN</h3>
+                    <p class="neon-description">The Queen of his dreams, radiant like the moon.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section class="events-section" id="events">
+            <h2 class="title-3d neon-pink-text">THE CELEBRATION</h2>
+            <div class="events-container">
+                <div class="event-card glass neon-border-blue reveal-up">
+                    <i class="fas fa-gem neon-text-blue"></i>
+                    <h3 class="neon-text-gold">MEHNDI</h3>
+                    <p class="neon-description">JULY 10, 2026 | 7:00 PM</p>
+                    <p class="neon-text-blue">Crystal Palms, Dubai</p>
+                    <button class="map-link">LOCATION HUB</button>
+                </div>
+                <div class="event-card glass neon-border-pink reveal-up">
+                    <i class="fas fa-crown neon-text-pink"></i>
+                    <h3 class="neon-text-gold">THE NIKAH</h3>
+                    <p class="neon-description">JULY 12, 2026 | 11:00 AM</p>
+                    <p class="neon-text-pink">Royal Heritage Mosque</p>
+                    <button class="map-link pink">LOCATION HUB</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP Form -->
+        <section class="rsvp-section" id="rsvp">
+            <div class="rsvp-form-container glass reveal-up">
+                <h2 class="neon-gold-text">SEND YOUR BLESSINGS</h2>
+                <form id="neon-rsvp">
+                    <div class="input-wrap">
+                        <input type="text" placeholder="YOUR NAME" class="neon-input-blue" required>
+                    </div>
+                    <div class="input-wrap">
+                        <input type="number" placeholder="GUEST COUNT" class="neon-input-pink" required>
+                    </div>
+                    <div class="input-wrap">
+                        <textarea placeholder="YOUR MESSAGE FOR THE COUPLE" class="neon-input-gold"></textarea>
+                    </div>
+                    <button type="submit" class="neon-submit-btn">SEND TO THE ROYALTY</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="neon-footer">
+            <div class="footer-line neon-line-gold"></div>
+            <h1 class="neon-gold-text">AYESHA & AHMED</h1>
+            <p class="neon-text-blue">Together into the Neon Forever.</p>
+            <div class="footer-links">
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-whatsapp"></i>
+            </div>
+            <p class="copyright">&copy; 2026 ROYAL NEON INVITES</p>
+        </footer>
+
+    </main>
+
+    <!-- Confetti & Sparkles -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
